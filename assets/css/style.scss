@@ -112,8 +112,12 @@ a:hover {
 }
 
 th {
-  text-align: left;
+  border-top: 2px solid $my-color;
   border-bottom: 1px solid $my-color;
+}
+
+td {
+  border-bottom: 2px solid $my-color;
 }
 
 
