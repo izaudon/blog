@@ -1,9 +1,11 @@
 ---
 ---
+@import "jekyll-theme-hacker";
 @import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap');
 
 $my-color: #4baafa;
+$sub-color: #666;
 $header-color: #04080c;
 $body-color: #10141f;
 
@@ -107,6 +109,11 @@ a {
 a:hover {
   text-decoration: underline;
   opacity: 0.8;
+}
+
+th {
+  text-align: left;
+  border-bottom: 1px solid $my-color;
 }
 
 
